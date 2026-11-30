@@ -12,9 +12,11 @@ class Solution:
 
         while queue:
             level+=1
-            for x in range(len(queue)):
+            for _ in range(len(queue)):
                 n=queue.popleft()
                 if not n.left and not n.right:
                     return level
-                if n.left : queue.append(n.left)
-                if n.right: queue.append(n.right)
+                if n.left : 
+                    queue.append(n.left)
+                if n.right: 
+                    queue.append(n.right)
