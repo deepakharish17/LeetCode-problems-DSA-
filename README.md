@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0509-fibonacci-number) |
+| [1201-ugly-number-iii](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/1201-ugly-number-iii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [3360-stone-removal-game](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/3360-stone-removal-game) |
 ## Recursion
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0540-single-element-in-a-sorted-array) |
 | [0713-subarray-product-less-than-k](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/1004-max-consecutive-ones-iii) |
+| [1201-ugly-number-iii](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/3934-smallest-unique-subarray) |
 ## Bit Manipulation
 |  |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/1201-ugly-number-iii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -411,4 +414,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0515-find-largest-value-in-each-tree-row) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
