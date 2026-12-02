@@ -379,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0543-diameter-of-binary-tree](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -390,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0543-diameter-of-binary-tree](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -414,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0404-sum-of-left-leaves) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0543-diameter-of-binary-tree](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0543-diameter-of-binary-tree) |
 ## Number Theory
 |  |
 | ------- |
@@ -434,4 +437,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/1201-ugly-number-iii) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
