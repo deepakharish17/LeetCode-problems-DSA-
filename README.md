@@ -226,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0151-reverse-words-in-a-string) |
 | [0686-repeated-string-match](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0686-repeated-string-match) |
 | [1202-smallest-string-with-swaps](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/1202-smallest-string-with-swaps) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Linked List
 |  |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/0234-palindrome-linked-list) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -374,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/deepakharish17/LeetCode-problems-DSA-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Tree
 |  |
 | ------- |
